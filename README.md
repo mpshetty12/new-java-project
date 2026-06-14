@@ -1,1 +1,1 @@
-# new-java-project
+# jwt-session-coockie-setup
